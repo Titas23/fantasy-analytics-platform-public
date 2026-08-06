@@ -1,0 +1,6 @@
+pandas
+numpy
+Faker
+PyYAML
+pytest
+python-dotenv
