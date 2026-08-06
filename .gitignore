@@ -1,20 +1,23 @@
-# Virtual environment
+# Virtual environments
 .venv/
 
 # Python cache
 __pycache__/
 *.py[cod]
 
-# Package builds
+# Mac files
+.DS_Store
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+
+# Build artifacts
 *.egg-info/
 dist/
 build/
 
-# Environment files
-.env
-
-# Data files
-data/raw/
-data/bronze/
-data/silver/
-data/gold/
+# Jupyter
+.ipynb_checkpoints/

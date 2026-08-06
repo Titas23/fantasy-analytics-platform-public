@@ -1,0 +1,82 @@
+[
+    {
+        "id": "1",
+        "full_name": "Nicole Smith",
+        "eligible_positions": [
+            "WR"
+        ],
+        "team_abbreviation": "ARM"
+    },
+    {
+        "id": "2",
+        "full_name": "Stacey Costa",
+        "eligible_positions": [
+            "RB"
+        ],
+        "team_abbreviation": "MIDDLE"
+    },
+    {
+        "id": "3",
+        "full_name": "Anthony Tran",
+        "eligible_positions": [
+            "QB"
+        ],
+        "team_abbreviation": "NEVER"
+    },
+    {
+        "id": "4",
+        "full_name": "Brianna Hogan",
+        "eligible_positions": [
+            "TE"
+        ],
+        "team_abbreviation": "GOOD"
+    },
+    {
+        "id": "5",
+        "full_name": "Maxwell Jenkins",
+        "eligible_positions": [
+            "TE"
+        ],
+        "team_abbreviation": "LARGE"
+    },
+    {
+        "id": "6",
+        "full_name": "Mark Greene",
+        "eligible_positions": [
+            "TE"
+        ],
+        "team_abbreviation": "GAME"
+    },
+    {
+        "id": "7",
+        "full_name": "Angela Williams",
+        "eligible_positions": [
+            "RB"
+        ],
+        "team_abbreviation": "GOOD"
+    },
+    {
+        "id": "8",
+        "full_name": "Nicole Reed",
+        "eligible_positions": [
+            "WR"
+        ],
+        "team_abbreviation": "SITE"
+    },
+    {
+        "id": "9",
+        "full_name": "Tiffany Lopez",
+        "eligible_positions": [
+            "QB"
+        ],
+        "team_abbreviation": "FORM"
+    },
+    {
+        "id": "10",
+        "full_name": "John Cooke",
+        "eligible_positions": [
+            "RB"
+        ],
+        "team_abbreviation": "TEACHER"
+    }
+]

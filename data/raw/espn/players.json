@@ -1,0 +1,82 @@
+[
+    {
+        "athlete_id": "1",
+        "displayName": "Sandra Hopkins",
+        "position": {
+            "abbreviation": "RB"
+        },
+        "team": "SHOULDER"
+    },
+    {
+        "athlete_id": "2",
+        "displayName": "Daniel Guzman",
+        "position": {
+            "abbreviation": "RB"
+        },
+        "team": "PICK"
+    },
+    {
+        "athlete_id": "3",
+        "displayName": "Tyrone Nguyen",
+        "position": {
+            "abbreviation": "WR"
+        },
+        "team": "INFORMATION"
+    },
+    {
+        "athlete_id": "4",
+        "displayName": "Joshua White",
+        "position": {
+            "abbreviation": "TE"
+        },
+        "team": "NATURE"
+    },
+    {
+        "athlete_id": "5",
+        "displayName": "Brendan Hamilton",
+        "position": {
+            "abbreviation": "RB"
+        },
+        "team": "RATE"
+    },
+    {
+        "athlete_id": "6",
+        "displayName": "Heidi Gonzalez",
+        "position": {
+            "abbreviation": "WR"
+        },
+        "team": "FIVE"
+    },
+    {
+        "athlete_id": "7",
+        "displayName": "David Conner",
+        "position": {
+            "abbreviation": "QB"
+        },
+        "team": "BUY"
+    },
+    {
+        "athlete_id": "8",
+        "displayName": "Christopher Murphy",
+        "position": {
+            "abbreviation": "WR"
+        },
+        "team": "PROFESSOR"
+    },
+    {
+        "athlete_id": "9",
+        "displayName": "Kathleen Nelson",
+        "position": {
+            "abbreviation": "WR"
+        },
+        "team": "REFLECT"
+    },
+    {
+        "athlete_id": "10",
+        "displayName": "Eric Zimmerman",
+        "position": {
+            "abbreviation": "WR"
+        },
+        "team": "DIFFERENCE"
+    }
+]

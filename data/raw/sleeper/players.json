@@ -1,0 +1,72 @@
+[
+    {
+        "player_id": "1",
+        "first_name": "Michelle",
+        "last_name": "Knox",
+        "pos": "TE",
+        "team": "NAME"
+    },
+    {
+        "player_id": "2",
+        "first_name": "Jacqueline",
+        "last_name": "Meadows",
+        "pos": "QB",
+        "team": "COMPUTER"
+    },
+    {
+        "player_id": "3",
+        "first_name": "Hannah",
+        "last_name": "Drake",
+        "pos": "QB",
+        "team": "AGREE"
+    },
+    {
+        "player_id": "4",
+        "first_name": "Jasmine",
+        "last_name": "Jones",
+        "pos": "RB",
+        "team": "NEAR"
+    },
+    {
+        "player_id": "5",
+        "first_name": "Cynthia",
+        "last_name": "Olsen",
+        "pos": "RB",
+        "team": "CAMERA"
+    },
+    {
+        "player_id": "6",
+        "first_name": "Alexander",
+        "last_name": "Scott",
+        "pos": "RB",
+        "team": "NOTHING"
+    },
+    {
+        "player_id": "7",
+        "first_name": "Nicole",
+        "last_name": "Clayton",
+        "pos": "WR",
+        "team": "TEAM"
+    },
+    {
+        "player_id": "8",
+        "first_name": "Matthew",
+        "last_name": "Knight",
+        "pos": "TE",
+        "team": "FOCUS"
+    },
+    {
+        "player_id": "9",
+        "first_name": "Kyle",
+        "last_name": "Lawson",
+        "pos": "QB",
+        "team": "REALLY"
+    },
+    {
+        "player_id": "10",
+        "first_name": "Joshua",
+        "last_name": "Hayden",
+        "pos": "WR",
+        "team": "CENTURY"
+    }
+]
