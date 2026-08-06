@@ -1,17 +1,20 @@
-# Python
-__pycache__/
-*.pyc
-
-# Environment
+# Virtual environment
 .venv/
 
-# Data
-data/raw/*
-data/processed/*
-data/warehouse/*
+# Python cache
+__pycache__/
+*.py[cod]
 
-# Jupyter
-.ipynb_checkpoints/
+# Package builds
+*.egg-info/
+dist/
+build/
 
-# OS
-.DS_Store
+# Environment files
+.env
+
+# Data files
+data/raw/
+data/bronze/
+data/silver/
+data/gold/

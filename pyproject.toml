@@ -1,16 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+
 [project]
-name = "fantasy-platform"
+name = "fantasy-analytics-platform"
 version = "0.1.0"
 description = "End-to-end fantasy sports analytics platform"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 
 dependencies = [
     "pandas",
     "numpy",
+    "pyyaml",
     "faker",
-    "pyyaml"
+    "pytest"
 ]
 
-[build-system]
-requires = ["setuptools"]
-build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
