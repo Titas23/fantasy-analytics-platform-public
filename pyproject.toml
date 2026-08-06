@@ -1,0 +1,16 @@
+[project]
+name = "fantasy-platform"
+version = "0.1.0"
+description = "End-to-end fantasy sports analytics platform"
+requires-python = ">=3.10"
+
+dependencies = [
+    "pandas",
+    "numpy",
+    "faker",
+    "pyyaml"
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
