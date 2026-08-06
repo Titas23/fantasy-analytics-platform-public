@@ -1,0 +1,7 @@
+environment: production
+
+logging:
+  level: INFO
+
+output:
+  format: parquet

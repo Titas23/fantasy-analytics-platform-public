@@ -1,0 +1,22 @@
+project:
+  name: fantasy_analytics_platform
+  version: 0.1.0
+
+league:
+  name: nfl
+  season: 2026
+
+data_source:
+  type: synthetic
+
+storage:
+  raw_path: data/raw
+  bronze_path: data/bronze
+  silver_path: data/silver
+  gold_path: data/gold
+
+output:
+  format: csv
+
+logging:
+  level: INFO
