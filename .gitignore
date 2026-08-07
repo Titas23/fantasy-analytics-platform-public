@@ -21,3 +21,10 @@ build/
 
 # Jupyter
 .ipynb_checkpoints/
+
+# Data files
+data/raw/
+data/processed/
+
+# Logs
+*.log

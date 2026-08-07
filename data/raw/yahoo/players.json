@@ -1,82 +1,82 @@
 [
     {
         "id": "1",
-        "full_name": "Nicole Smith",
+        "full_name": "Nicole Juarez",
         "eligible_positions": [
-            "WR"
+            "TE"
         ],
-        "team_abbreviation": "ARM"
+        "team_abbreviation": "CITY"
     },
     {
         "id": "2",
-        "full_name": "Stacey Costa",
+        "full_name": "Alejandro Becker",
         "eligible_positions": [
-            "RB"
+            "TE"
         ],
-        "team_abbreviation": "MIDDLE"
+        "team_abbreviation": "OCCUR"
     },
     {
         "id": "3",
-        "full_name": "Anthony Tran",
-        "eligible_positions": [
-            "QB"
-        ],
-        "team_abbreviation": "NEVER"
-    },
-    {
-        "id": "4",
-        "full_name": "Brianna Hogan",
-        "eligible_positions": [
-            "TE"
-        ],
-        "team_abbreviation": "GOOD"
-    },
-    {
-        "id": "5",
-        "full_name": "Maxwell Jenkins",
-        "eligible_positions": [
-            "TE"
-        ],
-        "team_abbreviation": "LARGE"
-    },
-    {
-        "id": "6",
-        "full_name": "Mark Greene",
-        "eligible_positions": [
-            "TE"
-        ],
-        "team_abbreviation": "GAME"
-    },
-    {
-        "id": "7",
-        "full_name": "Angela Williams",
-        "eligible_positions": [
-            "RB"
-        ],
-        "team_abbreviation": "GOOD"
-    },
-    {
-        "id": "8",
-        "full_name": "Nicole Reed",
+        "full_name": "Lee Proctor",
         "eligible_positions": [
             "WR"
         ],
-        "team_abbreviation": "SITE"
+        "team_abbreviation": "ACROSS"
     },
     {
-        "id": "9",
-        "full_name": "Tiffany Lopez",
-        "eligible_positions": [
-            "QB"
-        ],
-        "team_abbreviation": "FORM"
-    },
-    {
-        "id": "10",
-        "full_name": "John Cooke",
+        "id": "4",
+        "full_name": "Kayla Hunter",
         "eligible_positions": [
             "RB"
         ],
-        "team_abbreviation": "TEACHER"
+        "team_abbreviation": "SHE"
+    },
+    {
+        "id": "5",
+        "full_name": "Anna Rogers",
+        "eligible_positions": [
+            "QB"
+        ],
+        "team_abbreviation": "COLLECTION"
+    },
+    {
+        "id": "6",
+        "full_name": "Kevin Garcia",
+        "eligible_positions": [
+            "QB"
+        ],
+        "team_abbreviation": "TOGETHER"
+    },
+    {
+        "id": "7",
+        "full_name": "Jesus Thomas",
+        "eligible_positions": [
+            "RB"
+        ],
+        "team_abbreviation": "FUTURE"
+    },
+    {
+        "id": "8",
+        "full_name": "Melissa Combs",
+        "eligible_positions": [
+            "QB"
+        ],
+        "team_abbreviation": "ACCORDING"
+    },
+    {
+        "id": "9",
+        "full_name": "James Allen",
+        "eligible_positions": [
+            "QB"
+        ],
+        "team_abbreviation": "LONG"
+    },
+    {
+        "id": "10",
+        "full_name": "Peggy Thompson",
+        "eligible_positions": [
+            "WR"
+        ],
+        "team_abbreviation": "REST"
     }
 ]

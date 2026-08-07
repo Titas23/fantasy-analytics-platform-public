@@ -15,7 +15,7 @@ def write_json(data, filepath):
         exist_ok=True
     )
 
-    with open(path, 'w') as file:
+    with open(path, 'w', encoding="utf-8") as file:
         json.dump(
             data,
             file,
