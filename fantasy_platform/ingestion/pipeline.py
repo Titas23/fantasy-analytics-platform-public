@@ -34,7 +34,7 @@ def run_player_ingestion():
             normalize_player(player, source_name)
             for player in players
         ]
-        print('\ Normalized Players')
+        print("\nNormalized Players")
 
         for player in normalized_players:
             print(player)

@@ -27,4 +27,4 @@ data/raw/
 data/processed/
 
 # Logs
-*.log
+*.log*.log
