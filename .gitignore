@@ -22,9 +22,12 @@ build/
 # Jupyter
 .ipynb_checkpoints/
 
+# Pytest
+.pytest_cache/
+
 # Data files
 data/raw/
 data/processed/
 
 # Logs
-*.log*.log
+*.log
