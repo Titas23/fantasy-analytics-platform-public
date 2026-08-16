@@ -8,9 +8,15 @@ from fantasy_platform.ingestion.generators.teams import(
     generate_sleeper_teams,
     generate_yahoo_teams
 )
+from fantasy_platform.ingestion.generators.games import (
+    generate_espn_games,
+    generate_sleeper_games,
+    generate_yahoo_games,
+)
 
 from fantasy_platform.transformations.player_normalizer import normalize_player
 from fantasy_platform.transformations.team_normalizer import normalize_team
+from fantasy_platform.transformations.game_normalizer import normalize_game
 from fantasy_platform.ingestion.writers.json_writer import write_json
 
 player_sources = {
@@ -23,6 +29,12 @@ team_sources = {
     "espn": generate_espn_teams,
     "sleeper": generate_sleeper_teams,
     "yahoo": generate_yahoo_teams,
+}
+
+game_sources = {
+    "espn": generate_espn_games,
+    "sleeper": generate_sleeper_games,
+    "yahoo": generate_yahoo_games,
 }
 
 def run_ingestion(sources, normalizer, output_filename):
@@ -56,6 +68,14 @@ def run_team_ingestion():
         "teams.json"
     )
 
+def run_game_ingestion():
+    run_ingestion(
+        game_sources,
+        normalize_game,
+        "games.json"
+    )
+
 if __name__ == '__main__':
     run_player_ingestion()
     run_team_ingestion()
+    run_game_ingestion()
