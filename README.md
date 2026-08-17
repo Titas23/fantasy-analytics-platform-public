@@ -255,11 +255,13 @@ The project will continue to evolve through incremental releases.
 
 ### v0.2.0 — Core Fantasy Data Model
 
-* [ ] Team ingestion
-* [ ] Game ingestion
-* [ ] Player statistics
-* [ ] Expanded canonical data models
-* [ ] Relationships between players, teams, games, and statistics
+* [x] Team ingestion
+* [x] Game ingestion
+* [x] Player ingestion
+* [x] Expanded canonical data models
+* [x] Provider-specific data normalization
+* [x] Unified ingestion pipeline
+* [x] Automated normalization tests
 
 ### v0.3.0 — Data Quality & Analytics
 
